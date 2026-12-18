@@ -1,1 +1,1 @@
-window.POW_NUMERI={"nomi":82139,"comuni":4353,"campi":111,"paesi":11,"aggiornato":"2026-12-18","nl":848,"nver":254,"nr":44};(window.POW_NUMERI_CB||[]).forEach(function(f){try{f(window.POW_NUMERI)}catch(e){}});
+window.POW_NUMERI={"nomi":82147,"comuni":4353,"campi":111,"paesi":11,"aggiornato":"2026-12-18","nl":848,"nver":254,"nr":44};(window.POW_NUMERI_CB||[]).forEach(function(f){try{f(window.POW_NUMERI)}catch(e){}});
